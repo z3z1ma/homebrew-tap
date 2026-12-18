@@ -1,6 +1,6 @@
 # Apple Pi Homebrew tap
 
-[Apple Pi](https://github.com/z3z1ma/apple-pi) for Apple silicon Macs. This is a third-party tap. The cask becomes available after [the first release](https://github.com/z3z1ma/apple-pi/releases) has been published and verified.
+[Apple Pi](https://github.com/z3z1ma/apple-pi) for Apple silicon Macs. This is a third-party tap. The cask tracks [Apple Pi releases](https://github.com/z3z1ma/apple-pi/releases), including prereleases.
 
 Check the release notes for signing status. Gatekeeper may block unsigned builds. Do not install both CLIs into the same prefix.
 

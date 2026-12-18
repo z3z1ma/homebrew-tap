@@ -1,13 +1,14 @@
 cask "apple-pi" do
-  version "0.2.0"
-  sha256 "4e3fb8a9a61666dae549a1a38ed5a59d0aacbb9cdea9286e75f3aa185eeff31b"
+  arch arm: "arm64", intel: "x64"
 
-  url "https://github.com/z3z1ma/apple-pi/releases/download/v#{version}/apple-pi-desktop-macos-arm64.zip"
+  version "0.2.1"
+  sha256 arm:   "a01cc8fbe42815ef6369cba53d08abadcd1e78c4f474e6e817b6a41ed6adfe18",
+         intel: "bb52576f786c6c493b91764c0edff117c580ee9ff2439c693dcdf8b44371b020"
+
+  url "https://github.com/z3z1ma/apple-pi/releases/download/v#{version}/apple-pi-desktop-macos-#{arch}.zip"
   name "Apple Pi"
   desc "Local workspace for coding agents"
   homepage "https://github.com/z3z1ma/apple-pi"
-
-  depends_on arch: :arm64
 
   app "Apple Pi.app"
   binary "#{appdir}/Apple Pi.app/Contents/MacOS/apple-pi"

@@ -2,7 +2,7 @@
 
 [Apple Pi](https://github.com/z3z1ma/apple-pi) for Apple silicon Macs. This is a third-party tap. The cask becomes available after [the first release](https://github.com/z3z1ma/apple-pi/releases) has been published and verified.
 
-**Experimental:** Check the release notes for signing status. Gatekeeper may block unsigned builds. The bundled Bun runtime has a known SQLite limitation; [use the Node CLI](https://github.com/z3z1ma/apple-pi#readme) for important workspaces. Do not install both CLIs into the same prefix.
+**Experimental:** Check the release notes for signing status. Gatekeeper may block unsigned builds. Do not install both CLIs into the same prefix.
 
 ```sh
 brew tap z3z1ma/tap

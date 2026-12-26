@@ -1,33 +1,33 @@
 class ApplePi < Formula
   desc "Local browser workspace for coding agents"
   homepage "https://github.com/z3z1ma/apple-pi"
-  version "0.6.0"
+  version "0.7.0"
 
   on_macos do
     on_arm do
       url "https://github.com/z3z1ma/apple-pi/releases/download/v#{version}/apple-pi-macos-arm64.tar.gz"
-      sha256 "8a5fe2eab08bf74793f60cc6c7c0ac750c29cb8c77a1b2a90bbb8ec0578c4a5d"
+      sha256 "9561ff3107ff9ef1fefd527dcb970d42ac1963df0ac3c288f07862987cd824d1"
     end
   end
 
   on_macos do
     on_intel do
       url "https://github.com/z3z1ma/apple-pi/releases/download/v#{version}/apple-pi-macos-x64.tar.gz"
-      sha256 "a11417f33fa457c34d731539160a020ee7ca9d5a778bb19f46814996e2003e4c"
+      sha256 "29c29e433f1081e430358ed9a1f7048d9414e48d426e1f17f6024a786bb224cb"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/z3z1ma/apple-pi/releases/download/v#{version}/apple-pi-linux-arm64.tar.gz"
-      sha256 "860a1fde74bc01cba3ad723ec1895e7a52729436d144b2cc5db17e27e7827629"
+      sha256 "8393a126a35b7b4c588802842f4c8e83bb60738264d11eb775ac2576521deb7b"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/z3z1ma/apple-pi/releases/download/v#{version}/apple-pi-linux-x64.tar.gz"
-      sha256 "57cee8503a3ecee23d0c15a5eb33956bc670b2c4675ec75dee570fb52602b87e"
+      sha256 "f38d42b3d5a726555f770600c107d8976ef5105d6857477abbb78b9a0244f8cb"
     end
   end
 

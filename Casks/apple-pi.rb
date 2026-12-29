@@ -1,9 +1,9 @@
 cask "apple-pi" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.9.0"
-  sha256 arm:   "4c70678d625d36769f3a2821f65fbf691fc4f683669fb911b7684f13c27f4bc3",
-         intel: "11c526794d901c5b24f547c75c74a0e6545c1512b578898cd76f27d7c047ec2c"
+  version "0.9.1"
+  sha256 arm:   "12ec920388fb1fdf40eec08bf6a50766e07055fbb26a1113e890d731df80da5d",
+         intel: "e22cbc585de0f07563f318f0ba4afa3689665f87b2eb15fdcf70aefa5459372a"
 
   url "https://github.com/z3z1ma/apple-pi/releases/download/v#{version}/apple-pi-desktop-macos-#{arch}.zip"
   name "Apple Pi"
